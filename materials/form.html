@@ -1,0 +1,8 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><title>Замовлення</title><body><h1>Троянда</h1><form method="post" action="/orders">
+<label>Букет <select name="букет"><option>Польові</option><option>Сто одна</option><option>Білий піон</option><option>Маленька радість</option><option>Ранкова троянда</option></select></label>
+<label>День <input required type="date" name="дата_доставки"></label>
+<label>Початок години доставки <input required type="number" min="9" max="19" name="година"></label>
+<label>Адреса <input required name="адреса"></label>
+<label>Телефон <input required type="tel" name="телефон"></label>
+<label><input type="checkbox" name="позначка" value="сюрприз">Сюрприз</label>
+<label>Записка <input name="записка"></label><button>Замовити</button></form></body></html>
